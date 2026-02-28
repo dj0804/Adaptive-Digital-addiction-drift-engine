@@ -1,0 +1,32 @@
+=== PHASE 1 DIAGNOSTICS ===
+
+--- KL Divergence of HMM Gaussian Emissions ---
+KL(State 0 || State 1): 5834280.11
+KL(State 0 || State 2): 27355948.86
+KL(State 0 || State 3): 16081424.35
+KL(State 1 || State 2): 10637307.00
+KL(State 1 || State 3): 4426946.15
+KL(State 2 || State 3): 10092222.57
+
+--- EM Convergence (Global Prior) ---
+Model Converged: True
+History Length: 37
+Final 3 LLs: [-2608.9166720865696, -2608.904378291735, -2608.8956097873206]
+
+--- Dirichlet Matrices Sample (User 0) ---
+Alpha Prior: 50.0
+Global A:
+[[0.876 0.043 0.013 0.067]
+ [0.036 0.622 0.099 0.243]
+ [0.023 0.119 0.553 0.306]
+ [0.095 0.301 0.293 0.311]]
+User 0 A_u:
+[[0.883 0.031 0.01  0.077]
+ [0.035 0.61  0.097 0.258]
+ [0.04  0.112 0.559 0.289]
+ [0.123 0.274 0.284 0.319]]
+
+--- Drift Acceleration & Smoothness (User 0) ---
+Smoothness Metric (S): 0.1384
+P_risk (First 10): [1.    1.    1.    0.    0.    0.    1.    0.994 1.    0.022]
+Delta P_risk: [ 0.     0.     0.    -1.    -0.     0.     1.    -0.006  0.006 -0.978]

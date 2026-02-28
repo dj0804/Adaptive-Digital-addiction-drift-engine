@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+hmmlearn
+mlxtend
+shap
+matplotlib
+seaborn
+scipy
